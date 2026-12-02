@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dreaming in Ideas · Shawn Anto</title>
+<style>
+:root{--navy:#10152B;--purple:#30204F;--lav:#A99ACF;--blue:#829CCF;--cream:#F4F0E8;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--navy);color:#fff;font:17px/1.7 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0 0 .5em}h2{font-size:clamp(1.9rem,5vw,3.4rem)}h3{font-size:1.35rem}
+a{color:var(--lav)}.light a{color:#4a3a85}:focus-visible{outline:3px solid #FFD479;outline-offset:3px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(16,21,43,.92);backdrop-filter:blur(8px)}
+.nb{display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:auto;padding:12px 20px}
+.logo{font-family:var(--serif);letter-spacing:.18em;font-size:.95rem;color:#fff;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}nav ul a{color:var(--cream);text-decoration:none;font-size:.9rem}nav ul a:hover{color:var(--lav)}
+#menu{display:none;background:none;border:1px solid var(--lav);color:#fff;padding:8px 12px;border-radius:8px;font:inherit}
+#bar{height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--lav))}
+@media(max-width:860px){#menu{display:block}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy);padding:16px 20px;gap:14px}nav ul.open{display:flex}}
+section{position:relative;padding:100px 20px}.w{max-width:980px;margin:auto}
+.d1{background:linear-gradient(var(--navy),var(--purple))}.d2{background:linear-gradient(var(--purple),var(--navy))}
+.light{background:var(--cream);color:var(--navy);color-scheme:light}.light h2,.light h3{color:var(--purple)}
+.kick{letter-spacing:.16em;font-size:.82rem;font-weight:700;text-transform:uppercase;color:#D4CAF0}.light .kick{color:#3f2f78}
+.lead{font-size:1.25rem;max-width:640px}
+.by{display:inline-block;margin:6px 0 18px;padding:8px 18px;border-radius:99px;background:rgba(244,240,232,.14);border:1px solid #F4F0E8;color:#fff;font:600 1.05rem/1.4 var(--sans);letter-spacing:.04em}.sci{font-size:1.02rem;border-left:3px solid var(--lav);padding-left:16px;max-width:700px}
+.btn{display:inline-block;background:var(--lav);color:var(--navy);border:0;padding:13px 26px;border-radius:99px;font:600 .88rem var(--sans);letter-spacing:.1em;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(169,154,207,.4)}
+.xl{position:relative;z-index:6;cursor:pointer;font-size:1.25rem;padding:22px 46px;margin-top:10px;box-shadow:0 0 0 5px rgba(169,154,207,.28)}
+.try{display:inline-block;background:#FFD479;color:#10152B;font:700 .85rem/1.4 var(--sans);letter-spacing:.04em;padding:6px 16px;border-radius:99px;border:2px solid #10152B;margin:0 0 8px}
+.xl::after{content:"";position:absolute;inset:-4px;border-radius:99px}.dar{pointer-events:none;display:inline-block;margin-left:10px;font-size:1.15em;animation:bn 1.6s ease-in-out infinite}@keyframes bn{50%{transform:translateY(5px)}}
+.tab{background:transparent;color:inherit;border:1.5px solid currentColor;border-radius:12px;padding:9px 16px;font:inherit;cursor:pointer;transition:.2s}
+.tab:hover{background:rgba(169,154,207,.22)}.tab[aria-pressed=true]{background:var(--lav);color:var(--navy);border-color:var(--lav)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+#hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 70% 30%,#3d2a66,transparent 60%),linear-gradient(var(--navy),var(--purple))}
+#stars{position:absolute;inset:0;width:100%;height:100%}#hero .w{position:relative;z-index:2}
+#hero h1{font-size:clamp(2.3rem,7vw,5.2rem);margin:.3em 0}
+.hb{position:absolute;right:4%;top:50%;width:min(36vw,360px);opacity:.5;transform:translateY(-50%);animation:fl 8s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-55%)}}@keyframes pl{50%{opacity:.2}}.hb .n{animation:pl 3s infinite}
+.q{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:#D4CAF0;max-width:620px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+.split{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}@media(max-width:800px){.split{grid-template-columns:1fr}}
+.panel{border-left:4px solid var(--lav);padding:6px 0 6px 20px;min-height:120px}.panel h3{color:inherit}
+.scope{width:100%;height:110px;background:rgba(0,0,0,.28);border-radius:14px}
+.bw{position:relative;max-width:420px;margin:auto}.bw svg{width:100%;display:block}
+.hot{position:absolute;width:44px;height:44px;margin:-22px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(58,42,102,.94);color:#fff;font-size:.7rem;cursor:pointer;animation:hp 2.4s infinite}
+.hot[aria-pressed=true]{background:#FFD479;color:#10152B}@keyframes hp{50%{box-shadow:0 0 0 10px rgba(169,154,207,0)}}
+.cl{stroke:#A99ACF;stroke-width:2;stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 1.4s}.cl.on{stroke-dashoffset:0}
+.mid{background:radial-gradient(circle at 20% 20%,#2a2150,transparent 55%),var(--navy)}
+input[type=text]{width:100%;padding:14px;border-radius:12px;border:1.5px solid var(--lav);background:rgba(255,255,255,.1);color:inherit;font:inherit}
+.light input[type=text]{background:#fff;color:var(--navy)}label{display:block;margin:12px 0 6px}
+.big{font-family:var(--serif);font-size:clamp(1.5rem,4vw,2.3rem);color:#D4CAF0;margin:0}
+.steps{display:flex;gap:8px;margin:14px 0}.steps i{flex:1;height:6px;border-radius:3px;background:rgba(48,32,79,.2)}.steps i.on{background:var(--purple)}
+.map{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.node{background:#fff;color:var(--navy);border:2px solid var(--purple);border-radius:99px;padding:10px 18px;font:inherit;cursor:pointer;transition:.2s}
+.node:hover{transform:scale(1.04)}.node[aria-pressed=true]{background:var(--purple);color:#fff}.node.lk{outline:3px dashed #5b4a99;outline-offset:2px}
+.rp{background:#fff;border-radius:18px;padding:24px 28px;border-top:6px solid var(--purple);min-height:220px}
+.tag{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#3f2f78}
+.quiz{max-width:720px;margin:auto}.qs{font-family:var(--serif);font-size:1.6rem;min-height:3.4em}
+.pg{height:8px;border-radius:4px;background:rgba(255,255,255,.15);overflow:hidden}.pg b{display:block;height:100%;width:0;background:var(--lav);transition:width .5s}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.box{padding:26px;border-radius:18px}.kn{background:#fff;color:var(--navy);border:2px solid var(--blue)}.dn{background:var(--purple);border:2px dashed var(--lav);color:#fff}.box h3{color:inherit}.box li{margin:8px 0}
+#final{text-align:center;min-height:90vh;display:flex;align-items:center;background:radial-gradient(circle at 50% 110%,#4b3580,transparent 55%),var(--navy)}
+#final h2{font-size:clamp(2rem,5.5vw,4rem)}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--lav);color:var(--navy);font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40}#top.show{opacity:1;pointer-events:auto}
+.refs p{padding-left:2em;text-indent:-2em;margin:14px 0}.sr{position:absolute;left:-9999px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#000;padding:10px;z-index:99}.skip:focus{left:8px;top:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="nb"><a class="logo" href="#home">DREAMING IN IDEAS</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<ul id="links"><li><a href="#home">Home</a></li><li><a href="#science">The Science</a></li><li><a href="#memory">Memory &amp; Creativity</a></li><li><a href="#discoveries">Dream Discoveries</a></li><li><a href="#research">Research</a></li><li><a href="#explore">Explore</a></li></ul></div>
+<div id="bar" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></nav>
+<main id="main">
+
+<section id="home"><canvas id="stars" aria-hidden="true"></canvas>
+<svg class="hb" viewBox="0 0 200 160" role="img" aria-label="Glowing brain outline with connected points of light"><path d="M100 15c-25-12-60 0-62 30-18 8-20 36-4 48-6 24 22 45 46 36 8 10 28 10 36 0 24 9 52-12 46-36 16-12 14-40-4-48-2-30-37-42-62-30z" fill="none" stroke="#A99ACF" stroke-width="2"/><path d="M60 50l30 25 20-30 35 30M70 100l25-20 30 25M60 50l10 50" stroke="#A99ACF" fill="none" opacity=".7"/><g fill="#fff" class="n"><circle cx="60" cy="50" r="4"/><circle cx="90" cy="75" r="4"/><circle cx="110" cy="45" r="4"/><circle cx="145" cy="75" r="4"/><circle cx="70" cy="100" r="4"/><circle cx="125" cy="105" r="4"/></g></svg>
+<div class="w"><p class="kick">An interactive exploration of sleep, memory &amp; creativity</p>
+<h1>WHAT IF YOUR NEXT BIG IDEA HAPPENS WHILE YOU’RE ASLEEP?</h1>
+<p class="lead">Exploring the surprising connection between dreams, memory, and creativity.</p>
+<p><span class="by">By Shawn Anto · University of Minnesota, WRIT 1301W</span></p>
+<p class="q">“Have you ever woken up from a dream and wondered where those strange or random thoughts came from?”</p>
+<p class="lead" style="font-size:1.05rem">Maybe they weren’t random. Over the next few minutes you’ll tour a sleeping brain, solve a puzzle, meet two scientists whose breakthroughs were linked to dreams, and test what you know.</p><p class="lead" style="font-size:1rem"><span class="try">▶ INTERACTIVE</span> Whenever you see this gold tag, that part is clickable and tells you what to do. Everything without it is just reading.</p>
+<a class="btn xl" href="#step1" onclick="var e=document.getElementById('step1');window.scrollTo({top:e.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'});return false">EXPLORE THE SCIENCE<span class="dar" aria-hidden="true">↓</span></a></div></section>
+
+<section id="science" class="d2"><div class="w reveal"><p class="kick" id="step1">Step 1 · The sleeping brain</p>
+<h2>WHAT HAPPENS WHEN YOU FALL ASLEEP?</h2>
+<p class="lead">Your brain doesn’t switch off. It cycles through four stages all night, and each one has its own rhythm.</p>
+<div class="split"><div>
+<p><span class="try">▶ INTERACTIVE · Click a stage (N1, N2, N3, REM), or press play to watch a night of sleep</span></p><svg viewBox="0 0 400 130" id="hyp" role="img" aria-label="Sleep graph: stepping from N1 down to deep N3 sleep and up into REM. The currently selected stage is marked with a glowing dot and its label." style="width:100%"><path d="M10 25H70V55H130V105H230V55H290V25H360" fill="none" stroke="#829CCF" stroke-width="3"/><g font-size="11" fill="#F4F0E8"><text x="12" y="16">N1</text><text x="72" y="48">N2</text><text x="132" y="122">N3</text><text x="296" y="16">REM ★</text></g><circle id="dot" r="9" fill="#FFD479" cx="330" cy="25"/></svg>
+<div class="tabs" id="st" role="group" aria-label="Sleep stages"></div>
+<button class="btn" id="play" style="font-size:.78rem">▶ PLAY A NIGHT OF SLEEP</button></div>
+<div><p style="margin:0 0 12px" class="kick">Brain activity (illustrated):</p><svg class="scope" id="scope" viewBox="0 0 400 110" role="img" aria-label="Animated brain wave. Slow, tall waves in N3; fast, small waves in REM."><polyline id="wv" fill="none" stroke="#A99ACF" stroke-width="2.5"/></svg>
+<div class="panel" id="sp" aria-live="polite"></div></div></div>
+<p class="sci">Sleep stages are defined by brain activity; REM is linked to the most vivid dreams. But dreams can occur in <b>both REM and non-REM sleep</b>, so REM is not the only place they happen. Wave patterns here are simplified illustrations.</p></div></section>
+
+<section id="memory" class="mid"><div class="w reveal"><p class="kick">Step 2 · Explore your brain</p>
+<h2>YOUR BRAIN IS STILL WORKING WHILE YOU SLEEP.</h2>
+<p class="lead">While you rest, it keeps processing your day. Some of those memories may even become connected in unexpected ways.</p>
+<p><span class="try">▶ INTERACTIVE · Click the glowing HIP and NEO circles, then press the replay button</span></p><div class="split"><div class="bw"><svg viewBox="0 0 300 220" role="img" aria-label="Side view of a brain with the hippocampus deep in the center and neocortex nodes around the outer edge. Lines show memories moving from hippocampus to neocortex.">
+<path d="M150 20c-45-22-100 0-104 48-28 12-30 56-4 72-8 40 36 68 70 52 14 16 44 16 56 0 36 14 74-14 66-52 26-16 24-60-4-72-4-48-59-70-80-48z" fill="rgba(169,154,207,.1)" stroke="#A99ACF" stroke-width="2"/>
+<g id="ln"><line class="cl" x1="150" y1="125" x2="85" y2="70"/><line class="cl" x1="150" y1="125" x2="150" y2="65"/><line class="cl" x1="150" y1="125" x2="200" y2="90"/><line class="cl" id="nw" x1="85" y1="70" x2="200" y2="90" style="stroke:#FFD479"/></g>
+<g fill="#fff"><circle cx="85" cy="70" r="6"/><circle cx="150" cy="65" r="6"/><circle cx="200" cy="90" r="6"/><circle cx="150" cy="125" r="8" fill="#829CCF"/></g><g font-size="9" fill="#F4F0E8" text-anchor="middle"><text x="150" y="54">cortex</text><text x="200" y="79">cortex</text></g></svg>
+<button class="hot" style="left:50%;top:57%" data-i="0" aria-pressed="false" aria-label="Hippocampus">HIP</button>
+<button class="hot" style="left:29%;top:30%" data-i="1" aria-pressed="false" aria-label="Neocortex">NEO</button></div>
+<div><div class="panel" id="bp" aria-live="polite"><p><b>Click the HIP and NEO circles</b> on the brain to learn what each region does. The two plain white dots labeled “cortex” are other parts of the neocortex where memories can end up. Or press the replay button to watch a day unfold.</p></div>
+<p><button class="btn" id="rep">▶ REPLAY A DAY IN YOUR BRAIN</button></p></div></div>
+<p class="sci">Memory consolidation: the hippocampus helps hold new experiences, and during sleep they are gradually integrated into the neocortex. Chavez-Eakle and Chavez-Sanchez (2011) link this reorganization of memory traces to creative breakthroughs after sleep. Whether it produces new ideas is still being studied.</p></div></section>
+
+<section id="incubation" class="d1"><div class="w reveal"><p class="kick">Step 3 · Creativity challenge</p>
+<h2>SOMETIMES THE BEST IDEA COMES AFTER YOU STOP THINKING.</h2>
+<p class="lead">Ever been stuck on an assignment, slept, and then seen it totally differently? That has a name: <b>incubation</b>.</p>
+<p><span class="try">▶ INTERACTIVE · Type an answer in each box, then press REVEAL</span></p><div class="split"><div class="panel" style="min-height:0"><p class="kick" style="margin:0">Challenge 1</p><p>What one word connects all three?</p><p class="big">COTTAGE · SWISS · CAKE</p>
+<label for="c1">Your answer</label><input type="text" id="c1" maxlength="30"><p><button class="btn" id="c1b">REVEAL</button></p><p id="o1" aria-live="polite"></p></div>
+<div class="panel" style="min-height:0"><p class="kick" style="margin:0">Challenge 2</p><p>Invent a link between these two ideas:</p><p class="big" id="pr"></p>
+<label for="c2">Your connection</label><input type="text" id="c2" maxlength="90"><p><button class="btn" id="c2b">REVEAL</button> <button class="tab" id="c2n">Another pair</button></p><p id="o2" aria-live="polite"></p></div></div>
+<p class="sci">The answer to Challenge 1 is “cheese,” and it may have popped up without effort. Ritter and Dijksterhuis (2014) argue that unconscious processing during a break can help us loosen fixed thinking and reach remote associations. Wagner et al. (2004) found that sleep roughly doubled people’s chances of spotting a hidden shortcut in a task. Sleep doesn’t automatically solve problems; it may help support new perspectives. This is a fun activity, not a creativity test.</p></div></section>
+
+<section id="discoveries" class="light"><div class="w reveal"><p class="kick">Step 4 · Dream-inspired discoveries</p>
+<h2>SOME OF HISTORY’S BEST IDEAS HAVE BEEN LINKED TO DREAMS.</h2>
+<p><span class="try">▶ INTERACTIVE · Pick a story, then press NEXT CLUE to uncover it</span></p><div class="tabs" id="sty" role="group" aria-label="Choose a story"><button class="tab" aria-pressed="true" data-s="0">1865 · Kekulé’s snake</button><button class="tab" aria-pressed="false" data-s="1">1920 · Loewi’s dream</button></div>
+<div class="split"><div class="bw" style="max-width:300px"><svg id="sill" viewBox="0 0 200 200" role="img" aria-label="Illustration for the selected story" style="width:100%"></svg></div>
+<div><div class="steps" id="sg"></div><div class="rp" id="so" aria-live="polite"></div><p><button class="btn" id="nx">NEXT CLUE →</button></p></div></div>
+<p class="sci" style="border-color:#5b4a99">Both stories come from the scientists’ own later recollections. They show how dreamlike imagery may inspire ideas, but they are anecdotes, not proof that dreams cause discoveries (Barrett, 2017).</p></div></section>
+
+<section id="research" class="light" style="padding-top:20px"><div class="w reveal"><p class="kick">Step 5 · Interactive research</p>
+<h2>THE SCIENCE BEHIND DREAMS AND CREATIVITY.</h2>
+<p class="lead">Five studies, one web of ideas. Select a source, then follow its links to see how the research connects.</p>
+<p><span class="try">▶ INTERACTIVE · Click a source to read it. Dashed outlines show which sources connect to it</span></p><div class="map" id="map" role="group" aria-label="Sources"></div><div class="rp" id="rs" aria-live="polite"></div></div></section>
+
+<section id="explore" class="mid"><div class="w reveal"><p class="kick">Step 6 · Try it</p>
+<h2>WHAT IF YOU COULD GIVE YOUR BRAIN A QUESTION BEFORE BED?</h2>
+<p class="lead">It’s called <b>dream incubation</b>, and it’s less mystical than it sounds.</p>
+<p><span class="try">▶ INTERACTIVE · Type a question, then press the button</span></p><div class="panel"><p class="big">WHAT WOULD YOU LIKE YOUR BRAIN TO THINK ABOUT TONIGHT?</p>
+<label for="dq">Your question or creative challenge</label><input type="text" id="dq" maxlength="140">
+<p><button class="btn" id="dqb">EXPLORE DREAM INCUBATION</button></p><div id="dqo" aria-live="polite"></div><p class="sci">Your entry stays on this page and is never sent anywhere.</p></div></div></section>
+
+<section id="myths" class="d2"><div class="w quiz reveal"><p class="kick">Step 7 · Myth vs. science</p>
+<h2>HOW MUCH DO YOU REALLY KNOW?</h2>
+<p><span class="try">▶ INTERACTIVE · Decide TRUE or FALSE for each statement. Your score is tracked below</span></p><div class="pg" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="qp"><b></b></div><p id="qc" class="kick"></p>
+<p class="qs" id="qq"></p><div class="tabs" id="qb"><button class="tab" data-a="1">TRUE</button><button class="tab" data-a="0">FALSE</button></div>
+<div class="panel" id="qa" aria-live="polite" style="min-height:90px"></div><p><button class="btn" id="qn" hidden>NEXT →</button></p></div></section>
+
+<section id="know" class="light"><div class="w reveal"><p class="kick">Step 8 · Critical thinking</p>
+<h2>THE SCIENCE IS FASCINATING, BUT THERE ARE STILL QUESTIONS.</h2>
+<div class="two"><div class="box kn"><h3>✔ What research suggests</h3><ul><li>Sleep contributes to memory processing.</li><li>Unconscious processing may contribute to creative incubation.</li><li>Dreams can contain unexpected associations.</li><li>People sometimes report finding solutions through dreams.</li><li>Sleep may help people approach problems from new perspectives.</li></ul></div>
+<div class="box dn"><h3>What is still being investigated</h3><ul><li>Whether dreams themselves directly cause creative breakthroughs.</li><li>How much creativity comes from dreaming versus other sleep processes.</li><li>Why some people remember creative dreams and others do not.</li><li>Whether dream incubation consistently improves problem-solving.</li></ul></div></div>
+<p class="sci" style="border-color:#5b4a99"><b>Not all evidence is equal.</b> Personal accounts (Kekulé, Loewi) are memorable but can be reshaped by memory. Historical examples can’t be tested. Observational findings show patterns, not causes. Controlled experiments like Wagner et al. (2004) are strongest, but they study narrow tasks and did not track dreams. The honest conclusion: sleep likely helps; dreaming’s unique role is unproven.</p></div></section>
+
+<section id="final"><div class="w reveal"><h2>YOUR BRAIN MIGHT BE CREATING CONNECTIONS YOU HAVEN’T EVEN THOUGHT OF YET.</h2>
+<p style="max-width:700px;margin:auto">“Creativity doesn’t always happen when we force ourselves to think. Sometimes, stepping away from a problem, getting rest, and allowing our minds to process information can be just as valuable. Dreams might not automatically give us the answers, but they may provide another way for our brains to explore ideas and make unexpected connections.”</p>
+<p class="q" style="margin:28px auto">“Tonight, when you close your eyes, remember: your brain still has a lot of work to do.”</p>
+<a class="btn" href="#step1" onclick="var e=document.getElementById('step1');window.scrollTo({top:e.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'});return false">EXPLORE THE RESEARCH AGAIN</a>
+<p style="margin-top:36px"><span class="by">Created by Shawn Anto</span></p></div></section>
+
+<section id="refs" class="light" style="padding:80px 20px"><div class="w refs"><h2>References</h2>
+<p>Barrett, D. (2017). Dreams and creative problem-solving. <i>Annals of the New York Academy of Sciences, 1406</i>(1), 64–67. <a href="https://doi.org/10.1111/nyas.13412">https://doi.org/10.1111/nyas.13412</a></p>
+<p>Barrett, D. (2020). When the answer comes in a dream. <i>American Scientist, 108</i>(4), 200–203. <a href="https://doi.org/10.1511/2020.108.4.200">https://doi.org/10.1511/2020.108.4.200</a></p>
+<p>Chavez-Eakle, R. A., &amp; Chavez-Sanchez, R. (2011). Beyond incubation: Creative breakthroughs associated with sleep. <i>Sleep Medicine, 12</i>(4), 313–314.</p>
+<p>Ritter, S. M., &amp; Dijksterhuis, A. (2014). Creativity: The unconscious foundations of the incubation period. <i>Frontiers in Human Neuroscience, 8</i>, Article 215. <a href="https://doi.org/10.3389/fnhum.2014.00215">https://doi.org/10.3389/fnhum.2014.00215</a></p>
+<p>Wagner, U., Gais, S., Haider, H., Verleger, R., &amp; Born, J. (2004). Sleep inspires insight. <i>Nature, 427</i>(6972), 352–355. <a href="https://doi.org/10.1038/nature02223">https://doi.org/10.1038/nature02223</a></p></div></section>
+</main>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+const $=s=>document.querySelector(s),mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e},RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pr=(g,v)=>[...g.children].forEach(x=>x.setAttribute('aria-pressed',x===v));
+// sleep
+const S=[["N1","Light sleep","You drift off. Muscles relax and thoughts get loose and fragmentary.","Slow, small waves replace waking rhythms.","Brief dreamlike images can appear.",[330,25],6,10],["N2","Stable sleep","The longest stage of your night.","Short bursts called spindles appear, thought to be tied to memory.","Dreams occur here too, usually less vivid.",[100,55],4,14],["N3","Deep sleep","Hard to wake from. The body recovers.","Big, slow waves dominate.","Dreams can occur, often brief and less story-like.",[180,105],1.2,32],["REM","REM sleep ★","Eyes dart, the body is mostly paralyzed, and your mind starts to put on a show.","Fast, active waves look similar to waking, with strong emotion activity.","Dreams here tend to be vivid, emotional, and strange. This is the stage most linked to the research on creativity.",[330,25],7,12]];
+const pos={N1:[40,25],N2:[100,55],N3:[180,105],R:[330,25]};let cur=3,A=12,F=7,t0=0;
+const stB=$('#st');S.forEach((s,i)=>{const b=mk('button','tab',s[0]+(i==3?' ★':''));b.setAttribute('aria-pressed',i==3);b.onclick=()=>pick(i);stB.append(b)});
+function pick(i){cur=i;pr(stB,stB.children[i]);const s=S[i];$('#sp').innerHTML=`<h3>${s[0]} · ${s[1]}</h3><p>${s[2]}</p><p><b>Brain:</b> ${s[3]}</p><p><b>Dreaming:</b> ${s[4]}</p>`;const p=[[40,25],[100,55],[180,105],[330,25]][i];$('#dot').setAttribute('cx',p[0]);$('#dot').setAttribute('cy',p[1]);F=s[6];A=s[7];if(RM)draw(0)}
+function draw(t){let p='';for(let x=0;x<=400;x+=4){const j=cur==3?Math.sin(x*.9+t)*.4:0;p+=`${x},${55+A*(Math.sin(x/400*F*6.28+t*2)+j)} `}$('#wv').setAttribute('points',p)}
+(function L(t){draw(t/1000);if(!RM)requestAnimationFrame(L)})(0);pick(3);
+let pl=null;$('#play').onclick=function(){if(pl){clearInterval(pl);pl=null;this.textContent='▶ PLAY A NIGHT OF SLEEP';return}this.textContent='■ STOP';const seq=[0,1,2,1,3,1,2,3];let k=0;pick(seq[0]);pl=setInterval(()=>{k=(k+1)%seq.length;pick(seq[k])},2600)};
+// brain
+const B=[["Hippocampus","Think of it as your brain’s inbox. It holds fresh experiences from your day until sleep can sort them. (Chavez-Eakle & Chavez-Sanchez, 2011)"],["Neocortex","The long-term library. During sleep, memories are gradually integrated here with what you already know, which may link older ideas in new ways."]];
+const hs=[...document.querySelectorAll('.hot')];hs.forEach(h=>h.onclick=()=>{hs.forEach(x=>x.setAttribute('aria-pressed',x===h));const b=B[h.dataset.i];$('#bp').innerHTML=`<h3>${b[0]}</h3><p>${b[1]}</p>`});
+const cl=[...document.querySelectorAll('.cl')],bp=$('#bp');
+$('#rep').onclick=()=>{cl.forEach(l=>l.classList.remove('on'));bp.innerHTML='<h3>Daytime</h3><p>You take in lectures, conversations, and scrolling. The hippocampus holds the new traces.</p>';
+setTimeout(()=>{bp.innerHTML='<h3>Night: replay</h3><p>As you sleep, those memories are reactivated and passed toward the neocortex.</p>';cl.slice(0,3).forEach(l=>l.classList.add('on'))},RM?0:2600);
+setTimeout(()=>{bp.innerHTML='<h3>New link?</h3><p>Once integrated, separate memories sit closer together. The gold line is a possible new connection, not a guarantee.</p>';$('#nw').classList.add('on')},RM?0:5600)};
+// challenge
+$('#c1b').onclick=()=>{const v=$('#c1').value.trim().toLowerCase();$('#o1').textContent=(v==='cheese'?'Yes! ':v?`Good thinking about “${v}”. `:'')+'The answer is “cheese.” If it clicked suddenly, that sudden flash is what insight feels like.'};
+const P=[["LIBRARY","OCEAN","Both hold more than you can see at once, and both can be explored without ever finishing them."],["BRIDGE","MEMORY","Bridges link places; memories link moments."],["SEED","IDEA","Both start small and grow when given time."]];let pi=0;
+function pShow(){$('#pr').textContent=P[pi][0]+' ↔ '+P[pi][1];$('#o2').textContent='';$('#c2').value=''}
+$('#c2b').onclick=()=>{const v=$('#c2').value.trim();$('#o2').textContent=(v?`“${v}” is a real connection. `:'')+'One possible link: '+P[pi][2]+' Creative thinking often means joining ideas that seem far apart.'};
+$('#c2n').onclick=()=>{pi=(pi+1)%P.length;pShow()};pShow();
+// stories
+const ST=[[["The setting","Chemists in the 1860s knew benzene’s ingredients but not how its atoms fit together."],["The dream","Kekulé later said he dozed by a fire and saw atoms twisting like snakes, one seizing its own tail."],["The ring","He proposed that benzene’s six carbon atoms form a ring, which is the structure we still use."],["Handle with care","He told this story decades later, so historians debate it. It is an anecdote, not evidence that dreams cause discoveries."]],[["The question","In 1920, scientists argued whether nerves signal using electricity or chemicals."],["The dream","Loewi said he woke with an experiment in mind, scribbled it down, and after a second night with the same idea, ran it."],["The experiment","He transferred fluid from one stimulated frog heart to another, and the second heart slowed too. Nerves can send chemical messages."],["Handle with care","The dream is Loewi’s own later account. The experiment was real and later confirmed, earning a 1936 Nobel Prize shared with Henry Dale."]]];
+const IL=['<circle cx="100" cy="100" r="62" fill="none" stroke="#30204F" stroke-width="14" stroke-dasharray="360 30" stroke-linecap="round"/><circle cx="152" cy="62" r="11" fill="#30204F"/><text x="100" y="108" text-anchor="middle" font-size="20" fill="#30204F">C₆H₆</text>','<circle cx="45" cy="100" r="28" fill="#30204F"/><circle cx="155" cy="100" r="28" fill="#829CCF"/><g fill="#A99ACF"><circle cx="85" cy="92" r="6"/><circle cx="100" cy="104" r="6"/><circle cx="115" cy="94" r="6"/></g>'];
+let si=0,sk=0;function story(){const d=ST[si];$('#sill').innerHTML=IL[si];$('#sg').innerHTML=d.map((_,i)=>`<i class="${i<=sk?'on':''}"></i>`).join('');$('#so').innerHTML=`<p class="tag">Clue ${sk+1} of 4</p><h3>${d[sk][0]}</h3><p>${d[sk][1]}</p>`;$('#nx').textContent=sk==3?'↺ START OVER':'NEXT CLUE →'}
+$('#nx').onclick=()=>{sk=(sk+1)%4;story()};const sb=$('#sty');[...sb.children].forEach(b=>b.onclick=()=>{si=+b.dataset.s;sk=0;pr(sb,b);story()});story();
+// research
+const R=[["Chavez-Eakle & Chavez-Sanchez (2011)","Sleep Medicine · commentary","They link sleep-based reorganization of memory traces (hippocampus → neocortex) with creative breakthroughs, and suggest dreams may combine memories, emotions, and experiences into new patterns. This supplies the <i>how</i> behind the idea that sleep helps.","",[4,2]],["Barrett (2020)","American Scientist · feature","Barrett describes people finding solutions in dreams to problems they couldn’t solve awake, and how dreams may offer different perspectives. It supplies the <i>real-world stories</i>, which Wagner et al. test with controls.","https://doi.org/10.1511/2020.108.4.200",[3,4]],["Ritter & Dijksterhuis (2014)","Frontiers in Human Neuroscience · review","They argue that incubation works because unconscious processing continues during a break. It supplies the <i>theory</i> that could explain Barrett’s (2017, 2020) dream accounts.","https://doi.org/10.3389/fnhum.2014.00215",[3,4]],["Barrett (2017)","Annals of the NYAS · review","Barrett joins historical examples with scientific explanations of dreams and creativity, and describes dream incubation: focusing on a problem before sleep. Results vary between people, which is why the question is still open.","https://doi.org/10.1111/nyas.13412",[1,2]],["Wagner et al. (2004)","Nature · PRIMARY EXPERIMENT","Wagner, Gais, Haider, Verleger, and Born had people practice a number task with a hidden shortcut, then sleep or stay awake. About 59% of the sleep group found the shortcut vs. about 23% of the wake groups. Limits: one task, no dream reports, so it supports sleep’s role, not dreaming’s.","https://doi.org/10.1038/nature02223",[0,2]]];
+const mp=$('#map'),rs=$('#rs');R.forEach((r,i)=>{const b=mk('button','node',r[0]);b.setAttribute('aria-pressed','false');b.onclick=()=>{[...mp.children].forEach((x,j)=>{x.setAttribute('aria-pressed',x===b);x.classList.toggle('lk',r[4].includes(j))});rs.innerHTML=`<p class="tag">${r[1]}</p><h3>${r[0]}</h3><p>${r[2]}</p><p><b>Connects to</b> (dashed outline): ${r[4].map(j=>R[j][0]).join(' and ')}.</p>${r[3]?`<a href="${r[3]}" target="_blank" rel="noopener">${r[3]}</a>`:''}`};mp.append(b)});rs.innerHTML='<p>Select a source above.</p>';
+// dream q
+$('#dqb').onclick=()=>{const q=$('#dq').value.trim();$('#dqo').innerHTML=(q?`<p class="big" style="font-size:1.3rem">“${q.replace(/</g,'&lt;')}”</p>`:'')+'<p>Dream incubation means holding a specific question in mind as you fall asleep, for example by writing it down first. Barrett (2017, 2020) describes people who tried this, and some reported dreams related to their problem. The idea is that the question stays active in the background while you sleep.</p><p>Treat it as a reflection exercise: sleeping on a question may help you see it differently, but nothing guarantees you’ll dream about it or solve it, and research is still developing.</p>'};
+// quiz
+const Q=[["We only dream during REM sleep.",0,"Dreams also occur in non-REM sleep, though REM dreams tend to be more vivid."],["Sleep plays an important role in memory.",1,"Sleep helps stabilize new memories and integrate them with existing knowledge."],["Dreams can sometimes contain solutions to problems.",1,"True with caution: people report this (Barrett, 2017), but these accounts are self-reported and don’t prove dreaming caused the solution."],["Every dream has a hidden meaning.",0,"Dreams often draw on memories and concerns, but there’s no evidence of a universal hidden code."],["Taking a break from a problem can sometimes help creativity.",1,"Incubation research (Ritter & Dijksterhuis, 2014) finds breaks can help on some creative tasks, though not all."],["Dreaming automatically makes you more creative.",0,"Sleep may support insight (Wagner et al., 2004), but nothing shows dreaming guarantees creativity."]];
+let qi=0,sc=0,ans=false;function qs(){if(qi>=Q.length){$('#qq').textContent=`You scored ${sc} of ${Q.length}.`;$('#qb').hidden=true;$('#qn').hidden=true;$('#qc').textContent='Finished';$('#qa').innerHTML='<p>Whatever your score, notice how often the answer was “it depends.” That’s how real science works.</p><p><button class="btn" id="rq">TRY AGAIN</button></p>';$('#rq').onclick=()=>{qi=0;sc=0;$('#qb').hidden=false;qs()};return}ans=false;$('#qc').textContent=`Statement ${qi+1} of ${Q.length} · Score ${sc}`;$('#qq').textContent='“'+Q[qi][0]+'”';$('#qa').innerHTML='<p>True or false?</p>';$('#qn').hidden=true;[...$('#qb').children].forEach(b=>b.disabled=false);$('#qp').setAttribute('aria-valuenow',qi);$('#qp b').style.width=qi/Q.length*100+'%'}
+[...$('#qb').children].forEach(b=>b.onclick=()=>{if(ans)return;ans=true;const ok=+b.dataset.a===Q[qi][1];if(ok)sc++;$('#qa').innerHTML=`<p><b>${ok?'✔ Correct':'✘ Not quite'}</b>: the statement is ${Q[qi][1]?'supported':'not supported'}.</p><p>${Q[qi][2]}</p>`;$('#qn').hidden=false;$('#qn').textContent=qi==Q.length-1?'SEE SCORE':'NEXT →';$('#qc').textContent=`Statement ${qi+1} of ${Q.length} · Score ${sc}`;$('#qp b').style.width=(qi+1)/Q.length*100+'%'});
+$('#qn').onclick=()=>{qi++;qs()};qs();
+// chrome
+const mn=$('#menu'),ln=$('#links');mn.onclick=()=>{mn.setAttribute('aria-expanded',ln.classList.toggle('open'))};ln.onclick=e=>{if(e.target.tagName=='A'){ln.classList.remove('open');mn.setAttribute('aria-expanded','false')}};
+const bar=$('#bar'),tp=$('#top');addEventListener('scroll',()=>{const p=Math.min(100,scrollY/(document.documentElement.scrollHeight-innerHeight)*100||0);bar.style.width=p+'%';bar.setAttribute('aria-valuenow',Math.round(p));tp.classList.toggle('show',scrollY>600)},{passive:true});tp.onclick=()=>scrollTo({top:0});document.querySelectorAll('a[href="#step1"]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#step1').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+(function(){const c=$('#stars'),x=c.getContext('2d');let w,h,s;function r(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;s=Array.from({length:Math.min(120,w/9)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.3,p:Math.random()*6}))}r();addEventListener('resize',r);function d(t){x.clearRect(0,0,w,h);s.forEach(a=>{x.globalAlpha=.12+.45*Math.abs(Math.sin(RM?1:t/1500+a.p));x.fillStyle='#F4F0E8';x.beginPath();x.arc(a.x,a.y,a.r,0,7);x.fill()});if(!RM)requestAnimationFrame(d)}requestAnimationFrame(d)})();
+</script></body></html>
